@@ -1,3 +1,11 @@
+<<<<<<< HEAD
 Esta rama se realiza mientras estaba trabjando en el login.
 
 cambiando jiji
+=======
+Esta rama se realiza mientras estaba trabajando en el login.
+
+jeje esto no puede estar en un commit
+
+ahora si wuaa
+>>>>>>> login
